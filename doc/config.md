@@ -1,0 +1,17 @@
+# 設定ファイル
+
+`~/.todorc.json` に設定を書きます。
+
+```json
+{
+  "dataPath": "~/.todo/tasks.json",
+  "dateFormat": "YYYY-MM-DD",
+  "color": true
+}
+```
+
+| キー | 型 | 既定値 | 説明 |
+| --- | --- | --- | --- |
+| `dataPath` | string | `~/.todo/tasks.json` | 保存先 |
+| `dateFormat` | string | `YYYY-MM-DD` | 日付の表示形式 |
+| `color` | boolean | `true` | 色付き表示 |
