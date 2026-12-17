@@ -11,6 +11,8 @@
 | `doc/config.md` | 設定ファイル（ダミー） |
 | `doc/contributing.md` | コントリビュート方法（ダミー） |
 | `doc/links.md` | 参考リンク集（URL検証用） |
+| `doc/issue-refs.md` | Issue参照（検証用） |
+| `doc/patterns.md` | 表示パターン検証用 |
 
 ## クイックスタート
 
