@@ -17,3 +17,8 @@ Added #1: レポートを書く
 $ todo done 1
 Completed #1
 ```
+
+## もっと詳しく
+
+- コマンドの詳細は https://todo-cli.example.com/docs/commands を参照してください。
+- 設定は [設定ファイル](./config.md) を参照してください。
