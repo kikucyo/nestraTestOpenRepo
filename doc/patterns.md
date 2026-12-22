@@ -1,6 +1,6 @@
 # 表示パターン検証用
 
-`doc/links.md`・`doc/issue-refs.md` で表示に問題があった4パターンの、書き方の違いを集めたファイルです。
+`doc/reference/links.md`・`doc/issue-references.md` で表示に問題があった4パターンの、書き方の違いを集めたファイルです。
 
 ## 1. 参照の形のリンク
 
@@ -24,7 +24,7 @@
 - PR一覧: [Pull requests](../../../pulls)
 - ディレクトリ表示: [docフォルダ](../../../tree/main/doc)
 - ルートからのパス: [#2](/kikucyo/nestraTestOpenRepo/issues/2)
-- 同じフォルダのファイル: [links.md](links.md)
+- 同じフォルダのファイル: [links.md](reference/links.md)
 - 見出しへのリンク: [1. 参照の形のリンク](#1-参照の形のリンク)
 
 ## 3. 外部の画像
