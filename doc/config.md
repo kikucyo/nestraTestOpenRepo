@@ -6,7 +6,8 @@
 {
   "dataPath": "~/.todo/tasks.json",
   "dateFormat": "YYYY-MM-DD",
-  "color": true
+  "color": true,
+  "language": "ja"
 }
 ```
 
@@ -15,3 +16,4 @@
 | `dataPath` | string | `~/.todo/tasks.json` | 保存先 |
 | `dateFormat` | string | `YYYY-MM-DD` | 日付の表示形式 |
 | `color` | boolean | `true` | 色付き表示 |
+| `language` | string | `ja` | 表示言語 |

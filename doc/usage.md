@@ -8,6 +8,7 @@
 | `todo list` | タスク一覧を表示 |
 | `todo done <id>` | タスクを完了にする |
 | `todo rm <id>` | タスクを削除 |
+| `todo edit <id> <text>` | タスクを編集 |
 
 ## 例
 

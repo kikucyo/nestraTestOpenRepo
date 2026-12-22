@@ -13,6 +13,7 @@
 | `doc/links.md` | 参考リンク集（URL検証用） |
 | `doc/issue-refs.md` | Issue参照（検証用） |
 | `doc/patterns.md` | 表示パターン検証用 |
+| `doc/faq.md` | よくある質問（ダミー） |
 
 ## クイックスタート
 
