@@ -1,6 +1,6 @@
 # 設定ファイル
 
-`~/.todorc.json` に設定を書きます。
+`~/.todorc.json` に設定を書きます。環境変数 `TODO_CONFIG` で場所を変えることもできます。
 
 ```json
 {

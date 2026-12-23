@@ -7,12 +7,12 @@
 | パス | 内容 |
 | --- | --- |
 | `README.md` | このファイル |
-| `doc/usage.md` | 使い方（ダミー） |
+| `doc/commands.md` | 使い方（ダミー） |
 | `doc/config.md` | 設定ファイル（ダミー） |
 | `doc/reference/links.md` | 参考リンク集（URL検証用） |
 | `doc/issue-references.md` | Issue参照（検証用） |
 | `doc/patterns.md` | 表示パターン検証用 |
-| `doc/faq.md` | よくある質問（ダミー） |
+| `doc/roadmap.md` | ロードマップ（ダミー） |
 
 ## クイックスタート
 
